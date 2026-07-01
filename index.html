@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gia Ky | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            GiaKy<span>.</span>
+        </div>
+
+
+        <nav>
+            <ul>
+                <li class="active" data-tab="about">Giới thiệu</li>
+                <li data-tab="design">Sản phẩm Thiết kế</li>
+                <li data-tab="art">Tranh vẽ Digital</li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <section id="about" class="tab-content active">
+            <div class="about-container">
+
+                <!-- Sidebar -->
+
+                <aside>
+                    <img src="pic/ava.jpg" class="avatar">
+                    <h2>Vũ Gia Kỳ</h2>
+
+                    <p>
+                        Graphic Designer
+                        <br>
+                        Digital Artist
+                    </p>
+
+                    <div class="social">
+                        <a href="https://www.facebook.com/share/1G45xesUfX/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="mailto:Vuky10082007@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="tel:0935388168"><i class="fa-solid fa-phone"></i></a>
+
+                    </div>
+                    <a href="pj/CV.pdf" class="download-btn">Download CV</a>
+
+                </aside>
+
+                <!-- Hero -->
+
+                <div class="hero">
+
+                    <h5>Xin chào 👋</h5>
+                    <h1>Mình là <span>Vũ Gia Kỳ</span></h1>
+
+                    <h3>Graphic Designer & Digital Artist</h3>
+
+                    <p>
+                        Mình là một Graphic Designer và Digital Artist, đam mê sáng tạo và thiết kế. Mình luôn tìm kiếm
+                        những cơ hội để phát triển kỹ năng và tạo ra những sản phẩm độc đáo.
+                    </p>
+
+                    <div class="hero-info">
+                        <div>
+                            <h2>2+</h2>
+                            <span>Dự án lớn</span>
+                        </div>
+
+                        <div>
+                            <h2>10+</h2>
+                            <span>Tranh vẽ Digital</span>
+                        </div>
+
+                        <div>
+                            <h2>100%</h2>
+                            <span>Tự sáng tạo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="design" class="tab-content">
+            <div id="project-list">
+
+                <div class="section-title">
+                    <h1>
+                        Sản phẩm Thiết kế
+                    </h1>
+                    <p>
+                        Branding, Packaging, Typography, Poster,
+                        Banner, Mockup...
+                    </p>
+                </div>
+                <!-- JS Render -->
+                <div id="project-grid">
+                </div>
+
+            </div>
+            <div id="project-detail">
+            </div>
+        </section>
+
+        <section id="art" class="tab-content">
+            <div class="section-title">
+                <h1>
+                    Tranh vẽ Digital
+                </h1>
+
+                <p>
+                    Bộ sưu tập tranh vẽ Digital, bao gồm các tranh commission, fanart, concept art, và các tác phẩm sáng
+                    tạo khác.
+                </p>
+            </div>
+            <div id="art-gallery">
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+        © 2026 Vu Gia Ky Portfolio
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="projects.js"></script>
+    <script src="render.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
