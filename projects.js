@@ -60,7 +60,7 @@ const projects = [
     title: "Munmin Coffee",
     type: "Nhận diện thương hiệu (Brand Identity)",
     year: "2025",
-    cover: "pj/Munmin/6.jpg",
+    cover: "pj/Munmin/0.jpg",
     tools: ["Illustrator", "Photoshop"],
     tags: ["Packaging", "Branding"],
 
