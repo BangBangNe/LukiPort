@@ -105,4 +105,6 @@ const artworks = [
   "pj/Art/8.jpg",
   "pj/Art/9.jpg",
   "pj/Art/10.jpg",
+  "pj/Art/11.png",
+  "pj/Art/12.png"
 ];
