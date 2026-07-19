@@ -25,14 +25,7 @@ const projects = [
       {
         title: "Packaging",
         folder: "pj/Cocody",
-        images: [
-          "1.jpg",
-          "2.jpg",
-          "7.jpg",
-          "8.jpg",
-          "9.jpg",
-          "10.jpg",
-        ],
+        images: ["1.jpg", "2.jpg", "7.jpg", "8.jpg", "9.jpg", "10.jpg"],
       },
 
       {
@@ -71,46 +64,38 @@ const projects = [
       {
         title: "Packaging v1",
         folder: "pj/Munmin",
-        images: [
-          "1.jpg",
-          "2.jpg",
-          "3.jpg",
-          "4.jpg",
-          "5.jpg",
-        ],
+        images: ["1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg"],
       },
 
       {
         title: "Packaging v2",
         folder: "pj/Munmin/bb",
-        images: [
-          "1.jpg",
-          "2.jpg",
-          "3.jpg",
-          "4.jpg",
-          "5.jpg",
-          "6.jpg",
-          "7.jpg",
-        ],
+        images: ["1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg", "7.jpg"],
       },
 
       {
         title: "Mascot",
         folder: "pj/Munmin",
-        images: ["6.jpg"],
+        images: ["6.jpg", "8.jpg"],
+      },
+
+      {
+        title: "Poster",
+        folder: "pj/Munmin/PT",
+        images: ["1.jpg", "2.jpg", "3.jpg", "4.jpg"],
       },
 
       {
         title: "Leaflet",
         folder: "pj/Munmin/TR",
         images: ["1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg"],
-      }
+      },
     ],
   },
 ];
 
 const artworks = [
-  "pj/Art/1.jpg",
+  "pj/Art/1.png",
   "pj/Art/2.jpg",
   "pj/Art/3.jpg",
   "pj/Art/4.jpg",
@@ -120,5 +105,4 @@ const artworks = [
   "pj/Art/8.jpg",
   "pj/Art/9.jpg",
   "pj/Art/10.jpg",
-
 ];
